@@ -1,14 +1,14 @@
 apiVersion: argoproj.io/v1alpha1
 kind: AppProject
 metadata:
-  name: product-service-dev
+  name: product-service
   namespace: argocd
 spec:
   description: product-service 전용 프로젝트 (Section 5 실습)
   sourceRepos:
     - https://github.com/k-heungmin/product-service-manifests.git
   destinations:
-    - namespace: 'product-service-dev'
+    - namespace: 'product-service-*'
       server: https://kubernetes.default.svc
   clusterResourceWhitelist: []
   namespaceResourceWhitelist:
