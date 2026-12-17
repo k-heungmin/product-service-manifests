@@ -7,7 +7,7 @@ metadata:
   name: product-service-prod
   namespace: argocd
 spec:
-  project: product-service
+  project: product-service-dev
   source:
     repoURL: https://github.com/k-heungmin/product-service-manifests.git
     targetRevision: main
