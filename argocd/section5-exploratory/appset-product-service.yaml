@@ -15,13 +15,14 @@ spec:
         elements:
           - env: dev
           - env: staging
+          - env: prod
   template:
     metadata:
       name: 'product-service-{{env}}'
     spec:
       project: product-service
       source:
-        repoURL: https://github.com/<내계정>/product-service-manifests.git
+        repoURL: https://github.com/k-heungmin/product-service-manifests.git
         targetRevision: main
         path: 'overlays/{{env}}'
       destination:
